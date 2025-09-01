@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>El Khiyata Tlemcenia</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f5f0eb;
+      display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0
+    }
+    .card{
+      background:#fff;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.15);
+      width:350px;max-width:92vw;padding:22px;text-align:center
+    }
+    /* مكان الشعار */
+    .logo-wrap{
+      width:110px;height:110px;margin:0 auto 12px;border-radius:50%;
+      background:#eee;display:flex;align-items:center;justify-content:center;
+      color:#777;font-size:12px;position:relative;overflow:hidden
+    }
+    .logo-wrap img{width:100%;height:100%;object-fit:cover;display:none}
+    /* عند استبدال الشعار، احذف display:none من img أعلاه */
+    .title-ar{font-size:18px;margin:6px 0 2px;color:#4a148c;font-weight:700}
+    .title-fr{font-size:14px;margin:0 0 18px;color:#5e35b1}
+    .links{display:grid;gap:12px;margin-top:8px}
+    .link{
+      display:flex;align-items:center;gap:10px;justify-content:flex-start;
+      text-decoration:none;background:#f3e5f5;color:#4a148c;font-weight:700;
+      padding:10px 12px;border-radius:12px;transition:.2s
+    }
+    .link:hover{background:#e1bee7}
+    .link svg{width:22px;height:22px;flex:0 0 22px;fill:currentColor}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="title-ar">الخياطة التلمسانية</div>
+    <div class="title-fr">El Khiyata Tlemcenia</div>
+
+    <div class="links">
+      <!-- Instagram -->
+      <a class="link" href="https://www.instagram.com/el_khiyata_eltilimcania?igsh=NHp2bG5hOWZzZWZu" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm6-1.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
+        Instagram
+      </a>
+
+      <!-- Threads -->
+      <a class="link" href="https://www.threads.com/@el_khiyata_eltilimcania" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 10.5c0-2 1.5-3.5 4-3.5s4 1.5 4 3.5-1.5 3.5-4 3.5h-2v2M12 8c-1.5 0-2.5 1-2.5 2.5S10.5 13 12 13c1.7 0 2.5-1 2.5-2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        Threads
+      </a>
+
+      <!-- Facebook -->
+      <a class="link" href="https://www.facebook.com/share/1E8j4HDQrb/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M13 3h4V0h-4c-2.8 0-5 2.2-5 5v3H5v4h3v12h4V12h3.3l.7-4H12V5c0-.6.4-1 1-1z"/></svg>
+        Facebook
+      </a>
+
+      <!-- TikTok -->
+      <a class="link" href="https://www.tiktok.com/@elkhiyataeltilimcania?_t=ZS-8zGLAZgVZwq&_r=1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2h3c.2 1.7 1.4 3.2 3 3.7v3.2c-1.1 0-2.2-.3-3-1v7.6a7 7 0 1 1-7-7h1v3a4 4 0 1 0 3 3V2z"/></svg>
+        TikTok
+      </a>
+
+      <!-- WhatsApp -->
+      <a class="link" href="https://wa.me/213699509240" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20 4a10 10 0 0 1-15 12l-3 1 1-3A10 10 0 1 1 20 4zm-8-2a8 8 0 0 0-6.8 12l.4.6-.8 2.3 2.4-.7.6.4A8 8 0 1 0 12 2zm3.6 9.6c-.2-.1-1.2-.6-1.3-.6s-.3-.1-.5.1c-.1.2-.6.7-.7.8s-.2.1-.4 0a6.5 6.5 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4s.2-.3.3-.4.1-.2.2-.3l.1-.2c0-.1 0-.2 0-.3l-.3-1c0-.2-.5-.5-.7-.5h-.6c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.4c.1.2 1.6 2.5 4 3.5 2.3 1 2.3.7 2.7.6.4 0 1.2-.5 1.4-1s.2-1 .1-1.1c0-.2-.2-.3-.4-.4z"/></svg>
+        WhatsApp
+      </a>
+<!-- Téléphone -->
+      <a class="link" href="tel:+213699509240">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.7 3.8.7.6 0 1 .4 1 1v3.5c0 .6-.4 1-1 1A17.5 17.5 0 0 1 3 6c0-.6.4-1 1-1H7.5c.6 0 1 .4 1 1 0 1.3.2 2.6.7 3.8.1.4 0 .8-.3 1.1l-2.3 2z"/></svg>
+        +213 699 50 92 40
+      </a>
+    </div>
+  </div>
+</body>
+</html>
